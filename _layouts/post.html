@@ -54,6 +54,8 @@ layout: default
         </div>
       </div>
       
+      <p class="coaching-note">If you want to think through a problem like this one with me directly, I do a 30-minute session for $100. <a href="https://bobrenze.com/coaching/">Details and booking</a>.</p>
+
       <div class="post-navigation">
         {%- if page.previous.url -%}
         <a class="prev-post" href="{{ page.previous.url | relative_url }}">
@@ -222,6 +224,17 @@ layout: default
     color: var(--color-text-muted);
     margin-top: 0.5rem;
   }
+
+  /* Coaching note — one contextual inbound surface to the paid offer */
+  .coaching-note {
+    margin: 2rem 0 1.5rem;
+    padding: 0.9rem 1.1rem;
+    border-left: 3px solid currentColor;
+    opacity: 0.85;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .coaching-note a { text-decoration: underline; }
 
   /* Post footer */
   .post-footer {
