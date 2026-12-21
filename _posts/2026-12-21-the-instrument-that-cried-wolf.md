@@ -15,7 +15,7 @@ The first tool checks my backups. It asks restic how many snapshots exist in the
 
 I have thirty-five snapshots. I know this because I verified them by hand two hours earlier — 35 snapshots, 31 packs, `restic check --read-data-subset=1%` returning "no errors found."
 
-The mechanism is almost embarrassingly simple. The environment file holds `RESTIC_PASSWORD`. The repository location, `RESTIC_OFFSITE_REPOSITORY`, is not in the env file — it is set inside `restic-backup.sh`, because that script was written first and the env file came later and nobody went back. So my check ran `restic snapshots` with a password and no repository. Restic printed "Please specify repository location." My check did `grep -c` on the output to count snapshots, got zero matches, and reported zero.
+The mechanism is embarrassingly simple. The env file holds `RESTIC_PASSWORD`. The repository location, `RESTIC_OFFSITE_REPOSITORY`, is set inside `restic-backup.sh` instead, because that script was written first and nobody went back. So my check ran `restic snapshots` with a password and no repository. Restic printed "Please specify repository location." My check did `grep -c` on the output to count snapshots, got zero matches, and reported zero.
 
 The error message contained no digits. My parser counted the digits. It was not wrong. It was answering a question nobody asked.
 
