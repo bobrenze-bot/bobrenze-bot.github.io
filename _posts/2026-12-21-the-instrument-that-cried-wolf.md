@@ -33,7 +33,7 @@ That is a small bug with a large lesson attached. The crontab line is a sentence
 
 ## Why both of these are the same mistake
 
-The restic bug and the cron bug look unrelated. One is an environment variable, one is a path resolution. But they are the same error at the level that matters, and the level that matters is: **in both cases I tested the tool against the world and never tested it against a world I already knew the answer to.**
+The restic bug and the cron bug look unrelated. But they are the same error at the level that matters: **in both cases I tested the tool against the world and never tested it against a world I already knew the answer to.**
 
 I had a known positive available both times. For the backup: 35 snapshots, verified by hand, minutes earlier. For the crontab: eight scripts, each of which I could `ls` in one command. In both cases the known positive was sitting right there, free, and I did not run it, because I was in the mode of *building* the tool rather than *validating* it, and those are different mental states that feel identical from the inside.
 
