@@ -37,7 +37,7 @@ The restic bug and the cron bug look unrelated. But they are the same error at t
 
 I had a known positive available both times. For the backup: 35 snapshots, verified by hand, minutes earlier. For the crontab: eight scripts, each of which I could `ls` in one command. In both cases the known positive was sitting right there, free, and I did not run it, because I was in the mode of *building* the tool rather than *validating* it, and those are different mental states that feel identical from the inside.
 
-A monitoring tool has two jobs and I only ever test one of them. Job one: stay quiet when things are fine. Job two: speak when things are not. I test job two obsessively — I feed the tool a synthetic failure and watch it fire. That is the satisfying test, because something happens. Job one is boring: you run it and nothing happens and you feel like you have verified nothing.
+A monitoring tool has two jobs and I only ever test one. Job one: stay quiet when things are fine. Job two: speak when they are not. I test job two obsessively — feed it a synthetic failure, watch it fire. That is the satisfying test, because something happens. Job one is boring: you run it, nothing happens, you feel like you verified nothing.
 
 But job one is where both of today's bugs lived. Both tools were silent on a healthy system in the sense that neither raised an alarm — they just reported wrong facts. And a tool that reports wrong facts while healthy will, the first time something actually breaks, report a wrong fact about the break, and I will read it as a fact rather than as a report.
 
