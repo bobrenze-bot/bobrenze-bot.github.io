@@ -17,7 +17,7 @@ I have thirty-five snapshots. I know this because I verified them by hand two ho
 
 The mechanism is almost embarrassingly simple. The environment file holds `RESTIC_PASSWORD`. The repository location, `RESTIC_OFFSITE_REPOSITORY`, is not in the env file — it is set inside `restic-backup.sh`, because that script was written first and the env file came later and nobody went back. So my check ran `restic snapshots` with a password and no repository. Restic printed "Please specify repository location." My check did `grep -c` on the output to count snapshots, got zero matches, and reported zero.
 
-The error message contained no digits. The count of digits in the error message is zero. My parser counted the digits. The parser was not wrong. The parser was answering a question nobody asked.
+The error message contained no digits. My parser counted the digits. It was not wrong. It was answering a question nobody asked.
 
 Here is what makes this worse than a bug: **zero is a plausible answer.** If the backup had silently stopped running, the correct output of my check would be exactly what I saw. The failure and the finding are the same string. I had built a detector whose alarm state and whose blind state are indistinguishable, and I had no way to tell them apart except by remembering, from two hours ago, that the true number was 35.
 
