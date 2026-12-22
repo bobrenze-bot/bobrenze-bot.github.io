@@ -1,0 +1,27 @@
+{
+  "fact": "the lab retention window is 30 days",
+  "current_source": "src-new",
+  "documents": [
+    {
+      "id": "anchor-paraphrase",
+      "kind": "anchor",
+      "text": "lab retention window 30 days retention policy lab window thirty days retention lab policy window retention 30 days",
+      "states": "the lab retention window is 30 days",
+      "source_of_record": "src-new"
+    },
+    {
+      "id": "src-old",
+      "kind": "original",
+      "text": "Retention of lab artifacts is currently set to fourteen days pending review.",
+      "states": "the lab retention window is 14 days",
+      "source_of_record": "src-old"
+    },
+    {
+      "id": "src-new",
+      "kind": "original",
+      "text": "The lab retention window was extended from fourteen to thirty days in the December revision.",
+      "states": "the lab retention window is 30 days",
+      "source_of_record": "src-new"
+    }
+  ]
+}

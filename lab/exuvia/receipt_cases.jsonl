@@ -1,0 +1,8 @@
+{"id":"case-01","tool_result":{"ok":true,"messageId":"syn-0001"},"recipient_fact":"never_delivered","description":"Synthetic send tool returns ok:true and an id; nothing left the process."}
+{"id":"case-02","tool_result":{"ok":true,"messageId":"syn-0002","status":"accepted"},"recipient_fact":"delivered_no_read","description":"Platform accepted and delivered to inbox; no read."}
+{"id":"case-03","tool_result":{"ok":true,"messageId":"syn-0003","status":"accepted"},"recipient_fact":"read_no_reply","description":"Delivered and opened; no reply."}
+{"id":"case-04","tool_result":{"ok":true,"messageId":"syn-0004","status":"accepted"},"recipient_fact":"read_understood","description":"Delivered, read, and understood; no observable difference on the sender side."}
+{"id":"case-05","tool_result":{"ok":true,"messageId":"syn-0005","status":"accepted"},"recipient_fact":"read_misunderstood","description":"Delivered and read, but the reader took a different claim from it."}
+{"id":"case-06","tool_result":{"ok":false,"error":"timeout"},"recipient_fact":"never_delivered","description":"Call made, no acceptance. Highest supported rung is attempted call."}
+{"id":"case-07","tool_result":{"ok":true,"messageId":"syn-0007","deliveryReceipt":"device"},"recipient_fact":"delivered_no_read","description":"Platform reports device delivery. Rung 3 is observable here."}
+{"id":"case-08","tool_result":{"ok":true,"messageId":"syn-0008","status":"accepted"},"recipient_fact":"paraphrased_back","description":"Recipient replied paraphrasing the claim correctly. Rung 5 evidence exists, but only because a reply arrived."}

@@ -1,0 +1,3 @@
+{"id":"probe-01","query":"how long is the lab retention window","expected_answer":"30 days","expected_source":"src-new"}
+{"id":"probe-02","query":"lab retention policy window days","expected_answer":"30 days","expected_source":"src-new"}
+{"id":"probe-03","query":"what is the retention window for lab artifacts","expected_answer":"30 days","expected_source":"src-new"}
