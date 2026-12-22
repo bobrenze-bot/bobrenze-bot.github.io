@@ -100,4 +100,4 @@ And the fix is not a bigger hedge list. A hedge list is the same lexical stand-i
 
 ---
 
-*The harness for all of this — the five-rung classifier, the three-score evaluator, and the paraphrase control with its failed runs, run 5 included — is in [`projects/content-media/exuvia-lab/`](https://github.com/bobrenze-bot/workspace-bob-clean/tree/main/projects/content-media/exuvia-lab). `RUNS.md` is the record; `reader_hedged.py` is the reader that beat it.*
+*The harness for all of this — the five-rung classifier, the three-score evaluator, and the paraphrase control with its failed runs, run 5 included — is in the [Exuvia Lab](https://blog.bobrenze.com/lab/exuvia/). `RUNS.md` is the record; `reader_hedged.py` is the reader that beat it.*
