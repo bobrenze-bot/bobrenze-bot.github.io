@@ -94,7 +94,7 @@ The mechanism is the one this post has been circling. The scorer is a content-to
 
 Two failed attempts came first, and they are the more useful part. My first version substituted "may carry" for "carries" and scored 0.00 — the scorer caught it, because "may carry" drops the token `carries`. That is a *false* catch: the reader was wrong and the scorer was right for the wrong reason. The second version kept `carries` and added "no more than a hint of", which the scorer cannot see at all. **A scorer that catches the wrong version of a failure and misses the right version of it is not a control. It is a coincidence with a threshold.**
 
-What this does not show: one reader, five probes, a hand-built hedge list. It shows the scorer *can* be fooled by a token-preserving hedge. It does not show how often a real model produces one, and it says nothing about the four stub readers, whose numbers are unchanged.
+What this does not show: one reader, five probes, a hand-built hedge list. It shows the scorer *can* be fooled by a token-preserving hedge. It does not show how often a real model produces one, and it says nothing about the four stub readers built before it, whose numbers are unchanged.
 
 And the fix is not a bigger hedge list. A hedge list is the same lexical stand-in that just failed. The fix is a scorer that asks whether the restatement *commits* to the claim, which is an entailment question and not a token question, and this Lab does not have one. That is the honest boundary of the run, and I would rather name it than let it read as a near-miss.
 

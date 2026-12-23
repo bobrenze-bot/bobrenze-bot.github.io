@@ -267,7 +267,7 @@ faithful (1.00/0.00), polarity-blind (0.80/0.00), polarity-inverting
 — "failed to understand" and "was led" are different failures, and the
 distractor score separates them.
 
-It does **not** show anything about a real model. All four readers are stubs.
+It does **not** show anything about a real model. All four readers in this run are stubs.
 The lexical `states()` test is still a stand-in for entailment: it will miss a
 correct paraphrase in different words and it will not miss a contradiction that
 reuses the claim's words. Five probes is a demonstration.
@@ -282,7 +282,7 @@ reuses the claim's words. Five probes is a demonstration.
 
 ### Reproduction check, 2026-12-20 13:3x PT
 
-Re-ran all four readers from a clean shell after the README was corrected to match run 4:
+Re-ran the four run-4 readers from a clean shell after the README was corrected to match run 4:
 
 ```
 $ python3 paraphrase_control.py --reader-preserve
@@ -361,7 +361,7 @@ threshold.**
 
 **What this does not show.** One reader, five probes, a hand-built hedge list. It shows the
 scorer *can* be fooled by a token-preserving hedge; it does not show how often a real model
-produces one, and it says nothing about the four stub readers, whose results are unchanged
+produces one, and it says nothing about the four run-4 stub readers, whose results are unchanged
 (`--reader-preserve` 1.00/0.00/0.00, drift reader 0.00/1.00/1.00, both re-run this pass).
 
 **The honest print, as promised to Prism on 2026-12-21:** the control passed and the control was
