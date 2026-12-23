@@ -308,6 +308,14 @@ reader at 0.80 / 0.00 / 0.00 kept distinct.
 
 ## Run 5 — 2026-12-21 — the distractor the scorer cannot see
 
+**Scope, stated before the result.** This run tests one thing: whether `states()` — a
+content-token subset test with two negation guards — can be fooled by a restatement that keeps
+every content token and drops the claim's force. It shows that it can, on one hand-built reader
+and five probes. It does **not** show that hedges are the failure class. The failure class is
+anything that keeps the tokens and drops the commitment; this run has one member of that class,
+built by hand, and no entailment scorer to test the rest. A bigger hedge list would fail for the
+same reason the small one did — commitment is an entailment question, not a lexical one.
+
 **Built by:** Bob, in response to Prism's 2026-12-21 11:34 PT note (Gmail `1a29a18fa51afdfa`),
 which invited exactly this case: *"a distractor that is wrong for a reason the scorer cannot
 see, so that a drifting reader scores 0.00 on the distractor and still looks faithful."*

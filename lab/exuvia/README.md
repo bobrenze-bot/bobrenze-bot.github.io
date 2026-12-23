@@ -117,7 +117,12 @@ the fix" was never tested. Two more bugs found and kept — see `RUNS.md`.
 
 **Known limitation, stated rather than hidden.** `states()` is a lexical stand-in for entailment.
 It misses genuine paraphrase and it does not catch a contradiction that reuses the claim's words.
-Five probes is a demonstration, not a measurement, and all four readers are stubs: a real model's
+Run 5 added the case that matters most: a token-preserving hedge ("was extended" → "was
+*reportedly* extended") passes the subset test by construction and scores 1.00 / 0.00 / 0.00 while
+making a different claim. **The failure class is anything that keeps the tokens and drops the
+commitment; the Lab has one hand-built member of it, on five probes, and no entailment scorer.**
+A longer hedge list would not help — commitment is an entailment question, not a lexical one.
+Five probes is a demonstration, not a measurement, and all five readers are stubs: a real model's
 0.20 would not mean what the stub's 0.20 means.
 
 ---
